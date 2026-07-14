@@ -352,21 +352,12 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     apt-get -y remove --purge at-spi2-core tumbler gvfs-* && \
     apt-get -y autoremove && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
-        novnc
-        tigervnc-standalone-server
-        tigervnc-$TGR
-        websockify
         xterm
-        dbus-x11
         mousepad
         xclip
-        xfce4
-        xfce4-terminal
 EOF
 
 # TODO: can we generate desktop data with cli ???
-COPY desktop/xfce4 /usr/share/desktop-base/profiles/xdg-config/xfce4
-COPY desktop/pwncollege_background.jpg /usr/share/backgrounds/
 
 RUN rm /etc/xdg/autostart/*
 
@@ -380,7 +371,6 @@ FROM builder-desktop-${INSTALL_DESKTOP} AS builder-desktop
 FROM essentials AS builder-desktop-ghidra-no
 FROM essentials AS builder-desktop-ghidra-yes
 
-COPY desktop/Ghidra.desktop /usr/share/applications/
 RUN <<EOF
     wget -q -O /tmp/ghidra.zip https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_10.3_build/ghidra_10.3_PUBLIC_20230510.zip
     unzip /tmp/ghidra.zip -d /tmp
