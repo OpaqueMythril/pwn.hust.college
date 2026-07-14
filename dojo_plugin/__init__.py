@@ -27,7 +27,6 @@ from .utils.awards import update_awards
 from .pages.dojos import dojos, dojos_override
 from .pages.dojo import dojo
 from .pages.workspace import workspace
-from .pages.desktop import desktop
 from .pages.users import users
 from .pages.sso_login import sso
 from .pages.settings import settings_override
@@ -141,7 +140,6 @@ def load(app):
     app.register_blueprint(dojos)
     app.register_blueprint(dojo)
     app.register_blueprint(workspace)
-    app.register_blueprint(desktop)
     app.register_blueprint(sso)
     app.register_blueprint(users)
     app.register_blueprint(course)
@@ -167,7 +165,6 @@ def load(app):
     app.jinja_env.filters["markdown"] = render_markdown
 
     register_admin_plugin_menu_bar("Dojos", "/admin/dojos")
-    register_admin_plugin_menu_bar("Desktops", "/admin/desktops")
 
     if os.path.basename(sys.argv[0]) != "manage.py":
         bootstrap()
