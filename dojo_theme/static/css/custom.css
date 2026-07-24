@@ -322,3 +322,311 @@ hr {
     color: rgb(234, 234, 234) !important;
 }
 
+
+
+/* ===== Landing Page v2 ===== */
+
+/* --- CSS Variables (scoped) --- */
+.landing-page {
+    --lnd-black: #0a0a0a;
+    --lnd-white: #ffffff;
+    --lnd-gray: #9a9a9a;
+    --lnd-light-gray: #747474;
+    --lnd-dark-gray: #484848;
+    --lnd-green: #b5e853;
+    --lnd-gold: #ffc627;
+    --lnd-blue: #63c0f5;
+}
+
+/* --- Hero --- */
+.landing-hero {
+    background: var(--lnd-black);
+    text-align: center;
+    padding: 6rem 1.5rem 4rem 1.5rem;
+}
+
+.landing-wordmark {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-weight: 700;
+    font-size: clamp(2rem, 10vw, 5.5rem);
+    white-space: nowrap;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.landing-brand-white { color: var(--lnd-white); }
+.landing-brand-green { color: var(--lnd-green); }
+
+.landing-brand-dot {
+    position: relative;
+    display: inline-block;
+    min-width: 0.65em;
+    text-align: center;
+    z-index: 0;
+}
+
+/* --- Cursor dot: yellow bg blinks, dot changes black/white --- */
+.landing-brand-dot-cursor {
+    animation: landing-cursor-dot-color 1.2s step-end infinite;
+}
+
+.landing-brand-dot-cursor::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 8%;
+    right: 8%;
+    top: 12%;
+    bottom: 12%;
+    background: var(--lnd-gold);
+    animation: landing-cursor-bg-blink 1.2s step-end infinite;
+}
+
+/* --- Static dot: always white, no yellow bg --- */
+.landing-brand-dot-static {
+    color: #fff;
+}
+
+.landing-brand-dot-static::before {
+    content: none;
+}
+
+.landing-subtitle {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    color: var(--lnd-white);
+    margin-top: 1.5rem;
+    line-height: 1.6;
+}
+
+.landing-cta-btn {
+    display: inline-block;
+    color: var(--lnd-green);
+    border: 2px solid var(--lnd-green);
+    background: transparent;
+    padding: 0.75rem 3rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    margin-top: 2rem;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    letter-spacing: 0.05em;
+}
+
+.landing-cta-btn:hover {
+    background: var(--lnd-green);
+    color: var(--lnd-black);
+    text-decoration: none;
+}
+
+/* --- Layout --- */
+.landing-content {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.landing-section {
+    margin-top: 4rem;
+}
+
+.landing-section-title {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--lnd-green);
+    margin-bottom: 1.25rem;
+    text-align: left;
+}
+
+.landing-prose {
+    font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.85;
+    color: #d0d0d0;
+}
+
+.landing-prose p {
+    margin-bottom: 1.25rem;
+}
+
+.landing-prose a {
+    color: var(--lnd-blue);
+    text-decoration: none;
+}
+
+.landing-prose a:hover {
+    text-decoration: underline;
+}
+
+/* --- Divider --- */
+.landing-divider {
+    height: 0;
+    border: 0;
+    border-bottom: 1px dashed var(--lnd-dark-gray);
+    margin: 3rem 0;
+}
+
+/* --- Journey Cards --- */
+.landing-journey-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.landing-journey-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--lnd-dark-gray);
+    border-radius: 10px;
+    padding: 2rem 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    color: #d0d0d0;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 200px;
+}
+
+.landing-journey-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: var(--lnd-green);
+    text-decoration: none;
+    color: var(--lnd-white);
+    transform: translateY(-2px);
+}
+
+.landing-journey-card img {
+    display: block;
+    max-width: 64px;
+    max-height: 64px;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+}
+
+.landing-journey-card i {
+    color: var(--lnd-green);
+}
+
+.landing-journey-card h3 {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--lnd-green);
+    margin: 0;
+}
+
+.landing-journey-card p {
+    font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 0.9rem;
+    color: var(--lnd-gray);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* --- Resource Grid --- */
+.landing-resource-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5rem;
+    margin-top: 1.5rem;
+}
+
+.landing-resource-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+    color: var(--lnd-blue);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    min-width: 120px;
+}
+
+.landing-resource-item i {
+    font-size: 3.5rem;
+}
+
+.landing-resource-item:hover {
+    color: var(--lnd-green);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.landing-resource-item span {
+    font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 0.95rem;
+    color: #c0c0c0;
+}
+
+
+@keyframes landing-cursor-bg-blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+@keyframes landing-cursor-dot-color {
+    0%, 49% { color: #000; }
+    50%, 100% { color: #fff; }
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .landing-hero {
+        padding: 4rem 1rem 3rem 1rem;
+    }
+
+    .landing-journey-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .landing-content {
+        padding: 0 1rem;
+    }
+
+    .landing-section {
+        margin-top: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .landing-wordmark {
+        font-size: clamp(1.5rem, 8vw, 2.5rem);
+    }
+    .landing-hero {
+        padding: 3rem 1rem 2rem 1rem;
+    }
+
+    .landing-journey-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .landing-resource-grid {
+        gap: 1.5rem;
+    }
+
+    .landing-resource-item i {
+        font-size: 2.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .landing-brand-dot-cursor {
+        animation: none;
+        color: #000;
+    }
+    .landing-brand-dot-cursor::before {
+        animation: none;
+        opacity: 1;
+    }
+}

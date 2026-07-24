@@ -1,304 +1,234 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="container">
+<div class="landing-page">
 
-  <p><br>
-
-  <center>
-    <h1><b>pwn.hust.college</b></h1>
-    <h3>未知攻焉知防！</h3>
-    <h3>实践出真知！</h3>
-    <h3>寓教于乐！</h3>
-  </center>
-  
-  <br><br>
-  
-  <h1>欢迎来到 pwn.hust.college </h1>
-  <p>  <code>pwn.hust.college</code> 是一个基于神奇宝贝游戏设计的CTF趣味教育平台，供学生们学习和动手实践网络空间安全安全的核心概念。在平台中，同学们将化身为神奇宝贝训练家，通过挑战神奇宝贝道馆实践理论课堂中学习到的核心安全攻防技术，获取相应道馆徽章，最终成长为技术娴熟的白帽黑客。我们平台的设计理念为 <strong>未知攻焉知防</strong>、<strong>实践出真知</strong> 与 <strong>寓教于乐</strong>，旨在让同学们在玩游戏中动手实践网络空间安全中的攻防理论知识和技能。</p>
-
-  <p>  本平台由华中科技大学网络空间安全学院的出色<a href="#运维团队">白帽黑客团队</a>维护。目前该平台支撑网安学院的软件安全理论课程与实践课程，且免费开源。</p>
-  
-  <p>  如果您对本平台有任何意见、建议或反馈，请通过<a href="mailto:pwn_hust_college@hust.edu.cn"> pwn_hust_college@hust.edu.cn 邮箱</a>联系我们或在<a href="https://github.com/hust-open-atom-club/pwn.hust.college">本平台 <code>Git</code> 仓库</a>中提交 <code>issues</code>。</p>
-  
-  <p><br><br></p>
-  
-  <h1> 基本规则 </h1>
-
-  <p><code>pwn.hust.college</code> 创建的挑战关卡是教育素材，用于给华中科技大学网络空间安全学院的学生评分。因此，我们希望不要在互联网上发布这些挑战关卡的<strong>通关攻略、讲解视频和直播</strong>。显然，我们无法阻止您在互联网上发布内容，但我们努力使所有这些内容都变成公开的，我们希望您的帮助能够使 <code>pwn.hust.college</code> 保持为一个可行的教育平台。</p>
-
-  <p><br><br></p>
-  <!--
-    此处应该加上一张地图，包含从真新镇出发，挑战神奇宝贝道馆的图片
-  -->
-
-  <h1>神奇宝贝道馆</h1>
-  
-  <p>  在开展正式道馆挑战之前，我们先来介绍一下神奇宝贝道馆。每个神奇宝贝道馆都有一位馆主及其独特属性的神奇宝贝，同学们需要通关道馆挑战关卡，击败道馆馆主才能获得道馆徽章。<strong>注意</strong>，只有集齐 8 枚徽章的神奇宝贝训练家才能参加最终的神奇宝贝联盟大会。加油吧，各位神奇宝贝训练家！</p>
-  
-  <p><br></p>
-  
-  <h2>徽章（Badge）</h2> 
-  
-  <p>  徽章作为神奇宝贝训练家通过道馆馆主考验的标志，是大家参加神奇宝贝联盟大会的入场券，同时，也是神奇宝贝训练家的实力象征。为了激励大家学习热情，<strong>我们将制作好真实的道馆徽章，发放给完成道馆挑战的神奇宝贝训练家。</strong></p>
-  
-  <p><br></p>
-  
-  <h2>如何获得真实道馆徽章？</h2>
-  
-  <p>  一旦您完成所有必需的挑战关卡在平台中获得道馆徽章，您可以通过 <code>pwn.hust.college</code> 平台注册账号的关联邮件账号<a href="mailto:pwn_hust_college@hust.edu.cn">发送邮件</a>给我们，获取真实徽章！</p>
-
-  <p><br><br></p>
-  
-  <h1>入门篇</h1>
-  
-  <p>  首先，各位神奇宝贝训练家需要完成 <strong>入门篇</strong> 学习，才能从真新镇大木博士研究所获得神奇宝贝图鉴、神奇宝贝球等。开始学习吧，各位神奇宝贝训练家！</p>
-
-  <ul class="card-list" style="display: block; margin-left: auto; margin-right: auto; width: 30%;">
-    <a class="text-decoration-none" href="/dojo/welcome">
-      <li class="card card-small">
-      <div class="card-body">
-        <h4 class="card-title">入门篇</h4>
-        <p class="card-text">就决定是您了，皮卡丘!</p>
-        <div class="card-icon">
-          <img src="/themes/dojo_theme/static/img/dojo/PokeBall.svg" style="width: 50%;">
-        </div>
-      </div>
-      </li>
-    </a>
-  </ul>
-  
-  <p>  一旦您完成<strong>入门篇</strong>学习，便可以挑战基础篇中各种充满各种软件安全知识的神奇宝贝道馆。当您在学习和挑战过程中遇到问题，可以向<a href="https://pwn.cse.hust.edu.cn/sensai">大模型助手</a>提问或在<a href="https://kook.top/soUkFL"> <code>Kook</code> 服务器频道</a> 中寻找帮助。当然，<a href="https://kook.top/soUkFL"><code>Kook</code> 服务器频道</a>也是一个同其他神奇宝贝训练家交流经验和心得的地方。</p>
-  
-  <p><br><br></p>
-  
-  <h1>初级篇</h1>
-  
-  <p>  初级篇包含 4 个初级神奇宝贝道馆，分别是<strong>深灰道馆，华蓝道馆，枯叶道馆，金黄道馆</strong>。</p>
-  
-  <div style="overflow-x: auto;">
-    <table style="min-width: 500px;">
-      <thead>
-        <tr>
-          <th colspan="6" style="border-bottom: 2px solid #b5e853;"></th>
-        </tr>
-        <tr>
-          <th>课程</th>
-          <th>道馆</th>
-          <th>知识点</th>
-          <th>馆主</th>
-          <th>宝可梦</th>
-          <th>徽章</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td rowspan="4" style="height: 0">
-            <div
-              style="border-right: 1px dashed #b5e853; height: calc(100% - 16px); display: flex; flex-direction: column; justify-content: center;">
-              TBD</div>
-          </td>
-          <td><a href="/dojo/pewter">深灰道馆</a></td>
-          <td>-</td>
-          <td>小刚</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-074" title="小刚的小拳石"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-095" title="小刚的大岩蛇"></span>
-          </td>
-          <td>灰色徽章</td>
-        </tr>
-        <tr>
-          <td><a href="/dojo/cerulean">华蓝道馆</a></td>
-          <td>-</td>
-          <td>小霞</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-120" title="小霞的海星星"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-121" title="小霞的宝石海星"></span>
-          </td>
-          <td>蓝色徽章</td>
-        </tr>
-        <tr>
-          <td><a href="/dojo/vermilion">枯叶道馆</a></td>
-          <td>-</td>
-          <td>马志士</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-026" title="马志士的雷丘"></span>
-          </td>
-          <td>橙色徽章</td>
-        </tr>
-        <tr>
-          <td><a href="/dojo/saffron">金黄道馆</a></td>
-          <td>-</td>
-          <td>娜姿</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-063" title="娜姿的凯西"></span>
-            →
-            <span class="sprite-pm sprite-icon sprite-icon-064" title="娜姿的勇基拉"></span>
-          </td>
-          <td>金色徽章</td>
-        </tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <td colspan="6" style="border-top: 2px solid #b5e853;"></td>
-        </tr>
-      </tfoot>
-    </table>
+  <!-- ===== HERO ===== -->
+  <div class="landing-hero">
+    <h1 class="landing-wordmark">
+      <span class="landing-brand-white">pwn</span><!--
+   --><span class="landing-brand-dot landing-brand-dot-cursor">.</span><!--
+   --><span class="landing-brand-green">hust</span><!--
+   --><span class="landing-brand-dot landing-brand-dot-static">.</span><!--
+   --><span class="landing-brand-green">college</span>
+    </h1>
+    <p class="landing-subtitle">未知攻焉知防 &middot; 实践出真知 &middot; 寓教于乐</p>
+    <a href="/dojos" class="landing-cta-btn">开始学习</a>
   </div>
-  <br>
-  
-  <h1>中级篇</h1>
-  
-  <p>  中级篇包含 4 个中级神奇宝贝道馆，分别是<strong>玉虹道馆，浅红道馆，红莲道馆，常青道馆</strong>。</p>
 
-  <div style="overflow-x: auto;">
-    <table style="min-width: 500px;">
-      <thead>
-        <tr>
-          <th colspan="6" style="border-bottom: 2px solid #b5e853;"></th>
-        </tr>
-        <tr>
-          <th>课程</th>
-          <th>道馆</th>
-          <th>知识点</th>
-          <th>馆主</th>
-          <th>宝可梦</th>
-          <th>徽章</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td rowspan="4" style="height: 0">
-            <div
-              style="border-right: 1px dashed #b5e853; height: calc(100% - 16px); display: flex; flex-direction: column; justify-content: center;">
-              TBD</div>
-          </td>
-          <td><a href="/dojo/celadon">玉虹道馆</a></td>
-          <td>-</td>
-          <td>莉佳</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-114" title="蔓藤怪"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-070" title="口呆花"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-044" title="臭臭花"></span>
-          </td>
-          <td>彩虹徽章</td>
-        </tr>
-        <tr>
-          <td><a href="/dojo/fuchsia">浅红道馆</a></td>
-          <td>-</td>
-          <td>阿桔</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-048" title="阿桔#毛球"></span>
-            →
-            <span class="sprite-pm sprite-icon sprite-icon-049" title="阿桔#摩鲁蛾"></span>
-          </td>
-          <td>粉红徽章</td>
-        </tr>
-        <tr>
-          <td><a href="/dojo/cinnabar">红莲道馆</a></td>
-          <td>-</td>
-          <td>夏伯</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-112" title="夏伯#钻角犀兽"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-126" title="夏伯#鸭嘴火兽"></span>
-          </td>
-          <td>深红徽章</td>
-        </tr>
-        <tr>
-          <td><a href="/dojo/viridian">常青道馆</a></td>
-          <td>-</td>
-          <td>坂木</td>
-          <td>
-            <span class="sprite-pm sprite-icon sprite-icon-068" title="坂木（动画）#怪力"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-099" title="坂木（动画）#巨钳蟹（×2）"></span>
-            <span class="sprite-pm sprite-icon sprite-icon-112" title="坂木（动画）#钻角犀兽"></span>
-          </td>
-          <td>绿色徽章</td>
-        </tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <td colspan="6" style="border-top: 2px solid #b5e853;"></td>
-        </tr>
-      </tfoot>
-    </table>
-  </div>
-  
-  <h1>高级篇</h1>
-  
-  <p>  神奇宝贝联盟大会（Pokémon League Conference）是宝可梦动画中的宝可梦联盟比赛，在每个地区都有例行性的举办。若要取得参赛资格，通常要在联盟举办前，取得当地 8 枚以上的道馆徽章。</p>  
-  
-  <p><br><br></p>
-  
-  <h1>学习深造</h1>
-      
-  <p>当您学习完网络空间安全的基础知识并获得基础徽章后，您可以挑战更难的关卡！</p>
+  <div class="landing-content">
 
-  <p>CTF 是一个很好的方式，可以在有趣和合法的情况下练习您的黑客技能。查找即将举行的 <code>CTF</code> 活动的最流行的方式是在 <a href="https://ctftime.org">https://ctftime.org</a>，这里还有一个初学者 CTF 列表。如果您在华中科技大学学习，欢迎加入 <a href="https://l3hsec.com/">L3H CTF 俱乐部</a>。</p>
+    <hr class="landing-divider">
 
-  <p>如果您想参与网络空间安全方面的研究，但不知道如何入门，请考虑加入我们课题组实习，并<a href="mailto:dzm91@hust.edu.cn">联系我们</a>。</p>
-
-  <p><br><br></p>
-
-  <h1>贡献</h1>
-  
-  <p><code>pwn.hust.college</code> 基础架构及相关道馆仓库均开源在 <a href="https://github.com/hust-open-atom-club">华中科技大学开放原子开源俱乐部组织</a>，欢迎大家提交 PR 和 issue。然而，道馆仓库中不包含 write-up 或 solution。如果您是一位教育工作者，或者其他我们信任的人，并且对与神奇宝贝模块素材的合作感兴趣，可通过<a href="mailto:pwn_hust_college@hust.edu.cn">邮箱</a>联系我们。</p>
-
-  <p>如果您想参与贡献，请遵循 <strong>“上游优先”</strong> 原则，优先贡献由亚利桑那州立大学创建的上游 <code>pwn.collge</code> 平台。如果是 <code>pwn.hust.college</code> 平台上的特定问题或参与该平台的开源贡献，请提交 <code>issues</code> 或 <code>PR</code> 到我们的仓库。非常感谢！</p>
-  
-  <p><br><br></p>
-  
-  <h1>运维团队<a id="运维团队"></a></h1>
-  
-  <p>目前本平台由华中科技大学<a href="https://github.com/hust-open-atom-club/">网安学院开放原子开源俱乐部</a>成员开发并维护，他们分别是：</p>
-  
-  <ul>
-    <li><a href="https://github.com/mudongliang">慕冬亮</a> </li>
-    <li><a href="https://github.com/wumingzhilian">丁鹏宇</a> </li>
-    <li><a href="https://github.com/huyinhao">胡崟昊</a> </li>
-    <li><a href="https://github.com/CeS-3">黄宇浩</a> </li>
-  </ul>
-  
-  <p><br><br></p>
-  
-  <h1>资源</h1>
-  
-  <div class="container">
-    <div class="row text-center">
-      <div class="col-lg-auto m-3">
-        <figure>
-          <a class="text-decoration-none" href="https://github.com/hust-open-atom-club">
-            <img src="https://hust.openatom.club/assets/images/penguin-logo.png" style="height: 5em; width: 5em;">
-            <figcaption>开放原子开源俱乐部</figcaption>
-          </a>
-        </figure>
-      </div>
-      <div class="col-lg-auto m-3">
-        <figure>
-          <a class="text-decoration-none" href="https://kook.top/soUkFL">
-            <img src="https://hust.openatom.club/assets/images/kook.png" style="height: 5em; width: 5em;">
-            <figcaption>KOOK 社区服务器</figcaption>
-          </a>
-        </figure>
-      </div>
-      <div class="col-lg-auto m-3">
-        <figure>
-          <a class="text-decoration-none" href="https://github.com/hust-open-atom-club/pwn.hust.college">
-            <i class="fab fa-github fa-5x"></i>
-            <figcaption>平台代码仓库</figcaption>
-          </a>
-        </figure>
-      </div>
-      <div class="col-lg-auto m-3">
-        <figure>
-          <a class="text-decoration-none" href="mailto:pwn_hust_college@hust.edu.cn">
-            <i class="fas fa-envelope fa-5x"></i>
-            <figcaption>邮件联系</figcaption>
-          </a>
-        </figure>
+    <!-- ===== 欢迎介绍 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">欢迎来到 pwn.hust.college</h2>
+      <div class="landing-prose">
+        <p>
+          <code>pwn.hust.college</code> 是一个基于神奇宝贝游戏设计的 CTF 趣味教育平台，
+          供学生们学习和动手实践网络空间安全的核心概念。在平台中，同学们将化身为神奇宝贝训练家，
+          通过挑战神奇宝贝道馆实践理论课堂中学习到的核心安全攻防技术，获取相应道馆徽章，
+          最终成长为技术娴熟的白帽黑客。我们平台的设计理念为
+          <strong>未知攻焉知防</strong>、<strong>实践出真知</strong> 与 <strong>寓教于乐</strong>，
+          旨在让同学们在玩游戏中动手实践网络空间安全中的攻防理论知识和技能。
+        </p>
+        <p>
+          本平台由华中科技大学网络空间安全学院的出色白帽黑客团队维护。
+          目前该平台支撑网安学院的软件安全理论课程与实践课程，且免费开源。
+        </p>
+        <p>
+          如果您对本平台有任何意见、建议或反馈，请通过
+          <a href="mailto:pwn_hust_college@hust.edu.cn">pwn_hust_college@hust.edu.cn 邮箱</a>
+          联系我们或在
+          <a href="https://github.com/hust-open-atom-club/pwn.hust.college">本平台 Git 仓库</a>
+          中提交 issues。
+        </p>
       </div>
     </div>
+
+    <!-- ===== 基本规则 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">基本规则</h2>
+      <div class="landing-prose">
+        <p>
+          <code>pwn.hust.college</code> 创建的挑战关卡是教育素材，用于给华中科技大学
+          网络空间安全学院的学生评分。因此，我们希望不要在互联网上发布这些挑战关卡的
+          <strong>通关攻略、讲解视频和直播</strong>。我们希望您的帮助能够使
+          <code>pwn.hust.college</code> 保持为一个可行的教育平台。
+        </p>
+      </div>
+    </div>
+
+    <!-- ===== 你的学习旅程 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">你的学习旅程</h2>
+      <div class="landing-prose">
+        <p>
+          首先完成 <strong>入门篇</strong> 学习，才能从真新镇大木博士研究所获得神奇宝贝图鉴和神奇宝贝球。
+          随后挑战八个神奇宝贝道馆，集齐徽章，参加神奇宝贝联盟大会。加油吧，各位神奇宝贝训练家！
+        </p>
+      </div>
+
+      <div class="landing-journey-grid">
+        <a class="landing-journey-card" href="/dojo/welcome">
+          <img src="/themes/dojo_theme/static/img/dojo/PokeBall.svg" alt="Poké Ball">
+          <h3>入门篇</h3>
+          <p>就决定是您了，皮卡丘！</p>
+        </a>
+
+        <a class="landing-journey-card" href="/dojos">
+          <i class="fas fa-shield-alt fa-2x"></i>
+          <h3>初级道馆</h3>
+          <p>深灰 &middot; 华蓝 &middot; 枯叶 &middot; 金黄</p>
+        </a>
+
+        <a class="landing-journey-card" href="/dojos">
+          <i class="fas fa-trophy fa-2x"></i>
+          <h3>进阶挑战</h3>
+          <p>中级与高级道馆，冲击联盟大会</p>
+        </a>
+      </div>
+
+      <p style="text-align: center; margin-top: 1.5rem;">
+        <a href="/dojos" class="landing-cta-btn">查看全部道馆</a>
+      </p>
+    </div>
+
+    <!-- ===== 核心功能 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">核心功能</h2>
+      <div class="row text-center" style="margin-top: 1.2rem;">
+        <div class="col-md-3 col-6 mb-3">
+          <div style="border: 1px solid #3a3a3a; border-radius: 8px; padding: 1.2rem 0.5rem; height: 100%; background: rgba(255,255,255,0.02);">
+            <i class="fas fa-torii-gate fa-2x mb-2" style="color: #b5e853;"></i>
+            <h5>Dojo 道馆</h5>
+            <p style="color: #b0b0b0; line-height: 1.5; font-size: 0.9rem; margin-bottom: 0;">
+              按学习路径组织的挑战关卡体系
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div style="border: 1px solid #3a3a3a; border-radius: 8px; padding: 1.2rem 0.5rem; height: 100%; background: rgba(255,255,255,0.02);">
+            <i class="fas fa-flag fa-2x mb-2" style="color: #b5e853;"></i>
+            <h5>在线 Challenge</h5>
+            <p style="color: #b0b0b0; line-height: 1.5; font-size: 0.9rem; margin-bottom: 0;">
+              隔离的 Docker 沙箱环境，安全实践
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div style="border: 1px solid #3a3a3a; border-radius: 8px; padding: 1.2rem 0.5rem; height: 100%; background: rgba(255,255,255,0.02);">
+            <i class="fas fa-terminal fa-2x mb-2" style="color: #b5e853;"></i>
+            <h5>VS Code Workspace</h5>
+            <p style="color: #b0b0b0; line-height: 1.5; font-size: 0.9rem; margin-bottom: 0;">
+              Web IDE 在线编码，无需本地配置
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div style="border: 1px solid #3a3a3a; border-radius: 8px; padding: 1.2rem 0.5rem; height: 100%; background: rgba(255,255,255,0.02);">
+            <i class="fas fa-key fa-2x mb-2" style="color: #b5e853;"></i>
+            <h5>SSH 直连</h5>
+            <p style="color: #b0b0b0; line-height: 1.5; font-size: 0.9rem; margin-bottom: 0;">
+              通过 SSH 公钥认证进入挑战容器
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 神奇宝贝道馆 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">神奇宝贝道馆</h2>
+      <div class="landing-prose">
+        <p>
+          每个神奇宝贝道馆都有一位馆主及其独特属性的神奇宝贝。
+          同学们需要通关道馆挑战关卡，击败道馆馆主才能获得道馆徽章。
+          只有集齐 8 枚徽章的训练家才能参加最终的神奇宝贝联盟大会。
+        </p>
+        <p>
+          为了激励大家学习热情，<strong>我们将制作好真实的道馆徽章，发放给完成道馆挑战的神奇宝贝训练家。</strong>
+          一旦您完成所有必需的挑战关卡在平台中获得道馆徽章，您可以通过
+          <code>pwn.hust.college</code> 平台注册账号的关联邮件账号
+          <a href="mailto:pwn_hust_college@hust.edu.cn">发送邮件</a>给我们，获取真实徽章！
+        </p>
+      </div>
+    </div>
+
+    <!-- ===== 学习深造 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">学习深造</h2>
+      <div class="landing-prose">
+        <p>
+          当您学习完网络空间安全的基础知识并获得基础徽章后，您可以挑战更难的关卡！
+        </p>
+        <p>
+          CTF 是一个很好的方式，可以在有趣和合法的情况下练习您的黑客技能。
+          查找即将举行的 CTF 活动的最流行的方式是在 <a href="https://ctftime.org">https://ctftime.org</a>。
+          如果您在华中科技大学学习，欢迎加入 <a href="https://l3hsec.com/">L3H CTF 俱乐部</a>。
+        </p>
+        <p>
+          如果您想参与网络空间安全方面的研究，但不知道如何入门，请考虑加入我们课题组实习，并
+          <a href="mailto:dzm91@hust.edu.cn">联系我们</a>。
+        </p>
+      </div>
+    </div>
+
+    <!-- ===== 贡献 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">贡献</h2>
+      <div class="landing-prose">
+        <p>
+          <code>pwn.hust.college</code> 基础架构及相关道馆仓库均开源在
+          <a href="https://github.com/hust-open-atom-club">华中科技大学开放原子开源俱乐部组织</a>，
+          欢迎大家提交 PR 和 issue。然而，道馆仓库中不包含 write-up 或 solution。
+          如果您是一位教育工作者，或者其他我们信任的人，并且对与神奇宝贝模块素材的合作感兴趣，可通过
+          <a href="mailto:pwn_hust_college@hust.edu.cn">邮箱</a>联系我们。
+        </p>
+        <p>
+          如果您想参与贡献，请遵循 <strong>"上游优先"</strong> 原则，优先贡献由亚利桑那州立大学创建的上游
+          <code>pwn.college</code> 平台。如果是 <code>pwn.hust.college</code> 平台上的特定问题或参与该平台的开源贡献，
+          请提交 issues 或 PR 到我们的仓库。非常感谢！
+        </p>
+      </div>
+    </div>
+
+    <!-- ===== 运维团队 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">运维团队</h2>
+      <div class="landing-prose">
+        <p>
+          目前本平台由华中科技大学<a href="https://github.com/hust-open-atom-club/">网安学院开放原子开源俱乐部</a>
+          成员开发并维护，他们分别是：
+        </p>
+      </div>
+      <ul style="font-family: 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', sans-serif; font-size: 1.05rem; line-height: 1.85; color: #d0d0d0; padding-left: 1.5rem;">
+        <li><a href="https://github.com/mudongliang">慕冬亮</a></li>
+        <li><a href="https://github.com/wumingzhilian">丁鹏宇</a></li>
+        <li><a href="https://github.com/huyinhao">胡崟昊</a></li>
+        <li><a href="https://github.com/CeS-3">黄宇浩</a></li>
+      </ul>
+    </div>
+
+    <!-- ===== 资源 ===== -->
+    <div class="landing-section">
+      <h2 class="landing-section-title">资源</h2>
+      <div class="landing-resource-grid">
+        <a class="landing-resource-item" href="https://github.com/hust-open-atom-club">
+          <i class="fas fa-building"></i>
+          <span>开放原子开源俱乐部</span>
+        </a>
+        <a class="landing-resource-item" href="https://github.com/hust-open-atom-club/pwn.hust.college">
+          <i class="fab fa-github"></i>
+          <span>平台代码仓库</span>
+        </a>
+        <a class="landing-resource-item" href="mailto:pwn_hust_college@hust.edu.cn">
+          <i class="fas fa-envelope"></i>
+          <span>邮件联系</span>
+        </a>
+      </div>
+    </div>
+
   </div>
 </div>
 {% endblock %}
-
