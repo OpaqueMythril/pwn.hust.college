@@ -15,7 +15,6 @@
         {% if discord_enabled %}
         <a class="nav-link" id="settings-discord-tab" data-toggle="pill" href="#discord" role="tab">Discord</a>
         {% endif %}
-        <a class="nav-link" id="settings-kook-tab" data-toggle="pill" href="#kook" role="tab">KOOK</a>
       </div>
     </div>
     <div class="col-md-8">
@@ -153,26 +152,6 @@
           </div>
         </div>
         {% endif %}
-
-        <div class="tab-pane fade" id="kook" role="tabpanel">
-          {% if not kook_user %}
-          <a href="{{ url_for('kook.kook_connect') }}">
-            <button class="btn btn-primary btn-lg">连接到KOOK</button>
-          </a>
-
-          {% else %}
-          <h3>你的账户已经连接到KOOK。</h3>
-          <div style="margin-bottom: 24px;">用户名: {{ kook_user.username }}</div>
-
-          <a href="{{ url_for('kook.kook_connect') }}">
-            <button class="btn btn-primary btn-lg">更换账户</button>
-          </a>
-
-          <a href="{{ url_for('kook.kook_disconnect') }}">
-            <button class="btn btn-primary btn-lg">解除绑定</button>
-          </a>
-          {% endif %}
-        </div>
 
         <div class="tab-pane fade" id="tokens" role="tabpanel">
           {% with form = Forms.self.TokensForm() %}

@@ -4,7 +4,6 @@ from CTFd.cache import cache
 from CTFd.models import db, Users
 from flask import url_for
 
-from .kook import KookChannels, get_kook_user, send_group_message
 from .discord import DiscordChannels, send_channel_message
 from ..models import Dojos, Belts, Emojis, DojoChallenges, DiscordUsers
 
@@ -118,19 +117,34 @@ def update_awards(user, challenge):
     if dojo_challenge:
         award = dojo_challenge.module.name
 
-        # Kook notification
-        kook_user = get_kook_user(user.id)
-        if kook_user:
-            user_mention = f"(met){kook_user.id}(met)"
-            message = f"{user_mention} 恭喜 {user.name} 完成 《{award}》 ！:tada:"
-            send_group_message(message, KookChannels.AWARD)
-
         # Discord notification
         discord_user = DiscordUsers.query.filter_by(user_id=user.id).first()
         if discord_user:
             discord_mention = f"<@{discord_user.discord_id}>"
             message = f"{discord_mention} 恭喜 {user.name} 完成 《{award}》 ！:tada:"
             send_channel_message(message, DiscordChannels.AWARD)
+
+        # Email notification
+        try:
+            from .mail import send_email
+            if user.email:
+                dojo_name = dojo_challenge.module.dojo.name
+                subject = "【pwn.hust.college】恭喜你获得新的道馆徽章"
+                body = (
+                    f"{user.name}，你好！\n\n"
+                    f"恭喜你在 pwn.hust.college 平台成功通过了新的挑战，"
+                    f"获得了以下道馆徽章：\n\n"
+                    f"　　徽章：{award}\n"
+                    f"　　道馆：{dojo_name}\n\n"
+                    f"继续挑战更多关卡，收集全部徽章，"
+                    f"向神奇宝贝联盟大会前进吧！\n\n"
+                    f"https://pwn.hust.college"
+                )
+                send_email(user.email, subject, body)
+            else:
+                logger.debug("User %s has no email, skipping award notification", user.name)
+        except Exception:
+            logger.exception("Failed to send award email to %s", user.name)
 
     # Emoji Sync Logic
     should_have = {
